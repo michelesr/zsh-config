@@ -1,3 +1,6 @@
+# skip if non interactive
+[[ ! $- == *i* ]] && return
+
 # always run terminal in a tmux session
 source ~/Projects/zsh-config/tmux_always
 
