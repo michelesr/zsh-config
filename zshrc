@@ -1,3 +1,6 @@
+# skip if non interactive
+[[ ! $- == *i* ]] && return
+
 source ~/Projects/zsh-config/sessions/sway
 source ~/Projects/zsh-config/sessions/i3
 # source ~/Projects/zsh-config/sessions/gnome
